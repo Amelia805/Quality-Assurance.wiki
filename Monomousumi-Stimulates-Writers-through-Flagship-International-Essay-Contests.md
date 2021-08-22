@@ -1,0 +1,19 @@
+Everybody is talented because everybody who is human has something to express. -Brenda Ueland To cultivate the love for writing, Monomousumi continues on the journey of inviting the writer inside every individual through its Monthly [International Essay Competition ](https://monomousumi.com/essay-competition/), in collaboration with its official sponsors [Inkyourthought](https://www.inkyourthought.com/), [Witblox](https://witblox.com/), [Innovative Brains Academy ](https://www.ibacademy.in/)and Scotty's [Wanderquest ](https://www.wanderquest.in/monthly-subscription-boxes-for-kids-6-to-12-years/). Monomousumi has been successfully conducting monthly international writing contests for several years. It conducts an International Essay Contest periodically every month throughout the year with thousands of participants nationally and internationally. The essay contest is recorded in the India Book of Record for holding an International monthly essay contest for the longest duration. The contest is totally free and there is no registration fee required. Judged as the Best Education & Technology Platform India, 2020 by Acquisition International and many other accolades, Monomousumi embarked on a journey to give a non-commercial platform for creative writers to voice their thoughts in May 2018. With the Monthly International Essay Competition, Monomousumi provides an authentic and transparent platform for writers of all ages, divided into two categories:
+
+Junior Category (14 years and below) and Senior Category (Above 14 years), to pen down their thoughts and ideas. The growing popularity of the platform stands testimonial of the reliable space for writers to have an opportunity to write, engage and learn.
+
+In collaboration with Witblox ,the winners stand a chance to win WitBlox Robotics kit for building cool Robots, Projects and inventions. WitBlox kit is a perfect tool box for those who love to make or break things. Scotty's Wanderquest helps the young mind explore a new country through its innovative travel box, while inkyourthought sponsors with books and help the writers to publish their books. Witblox, designed and developed by We Techshiksha Labs PVT Ltd, Mumbai based education technologycompany founded by IIT Bombay alumnus, Mr . Amit Modi. Witblox App is a community of children Makers from all over India who love to tinker and build projects. It is a free to use App where children can learn to build Drones, Robots Coding,or any tech based projects and share it with others. Their WitBlox kit is easy to use modular plug and play electronics using which children can easily build cool Robots and projects without the need for soldering, programming or complex electronic circuits. Thousands of children are using WitBlox kits to make their first Robots and start their journey in Robotics. Monomousumi publicly announced its official partnership with Witblox for different content. 
+
+As mentioned
+
+above Monomousumi has been holding contests every month for writers where not only winners but also all participants will get honored with exciting prizes.
+
+"Our association with Witblox would definitely help in creating next-generation innovators and
+
+idea-makers," Says Monomousumi Founder and Director Ms. Mousumi Kundu. "This shall be the great opportunity for upcoming writers who seek a chance," says CEO Techshiksha Mr. Amit Modi. 
+
+The prizes include 3 Withblox Robotic kits worth 2500 INR. Robotic classes and many more. Candidates are heartily invited by Monomousumi to show their creativity and grab exciting prizes.
+
+Interested candidates,
+
+please visit for more details : https://monomousumi.com/essay-competition/
